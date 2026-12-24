@@ -61,3 +61,8 @@
 /* Search ads */
 .hs-ad { border:1px solid var(--hub-line); border-radius:8px; padding:12px 14px; background:var(--hub-card); font-size:14px; overflow-wrap:anywhere; }
 .hs-ad span { font-size:12px; color:var(--hub-mute); } .hs-ad strong { display:block; margin:4px 0; font-size:17px; font-weight:500; color:var(--hub-accent); } .hs-ad p { margin:0; }
+/* the script for a call */
+.hs-call { list-style:none; margin:0; padding:0; counter-reset:c; display:grid; gap:12px; max-width:760px; }
+.hs-call li { counter-increment:c; }
+.hs-call h3::before { content:counter(c) '. '; }
+.hs-say { border-left:3px solid var(--hub-accent); padding-left:12px; margin-bottom:0; }

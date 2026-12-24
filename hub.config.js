@@ -12,7 +12,7 @@ window.HUB_CONFIG = {
   chips: [{ text: 'Invented firm, sample data', kind: 'warn' }],
   tokens: { accent: '#1f5c4d', accentSoft: '#e6efec', bar: '#14302a', onBar: '#eef4f2', onBarMute: '#b2c7c1', barLine: '#1f463d', barCtl: '#1f463d', barHover: '#2a574c' },
   tokensDark: { accent: '#8fc9b7', accentSoft: '#1d342e' },
-  skin: 'skin.css?v=11e9119896',
+  skin: 'skin.css?v=6ba89dea33',
   storage: { prefix: 'merrowfield-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=a6ac08f836', 'chassis/gate-store.js'], keyDoc: 'hubs/merrowfield/meta/gate', roles: ['admin', 'guest'] },
